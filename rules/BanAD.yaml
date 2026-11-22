@@ -16,7 +16,6 @@ payload:
 - DOMAIN-KEYWORD,guanggao
 - DOMAIN-KEYWORD,omgmta
 - DOMAIN-KEYWORD,omniture
-- DOMAIN-KEYWORD,openx
 - DOMAIN-KEYWORD,partnerad
 - DOMAIN-KEYWORD,pingfore
 - DOMAIN-KEYWORD,socdm
@@ -412,6 +411,9 @@ payload:
 - DOMAIN-SUFFIX,oadz.com
 - DOMAIN-SUFFIX,oneapm.com
 - DOMAIN-SUFFIX,onetad.com
+- DOMAIN-SUFFIX,openx.net
+- DOMAIN-SUFFIX,openxenterprise.com
+- DOMAIN-SUFFIX,openxmarket.asia
 - DOMAIN-SUFFIX,optaim.com
 - DOMAIN-SUFFIX,optimix.asia
 - DOMAIN-SUFFIX,optimix.cn
