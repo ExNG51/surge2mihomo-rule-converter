@@ -29,9 +29,6 @@ payload:
 - DOMAIN-SUFFIX,refinitiv.com
 - DOMAIN-SUFFIX,robinhood.com
 - DOMAIN-SUFFIX,sentry.io
-- DOMAIN-SUFFIX,topstep.com
-- DOMAIN-SUFFIX,topsteptrader.com
-- DOMAIN-SUFFIX,topstepx.com
 - DOMAIN-SUFFIX,tradingview.com
 - DOMAIN-SUFFIX,tradovate.com
 - DOMAIN-SUFFIX,tradovateapi.com
