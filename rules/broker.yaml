@@ -2,10 +2,12 @@ payload:
 # USER-AGENT,IBKR* (USER-AGENT not supported in Clash)
 # USER-AGENT,OANDA* (USER-AGENT not supported in Clash)
 # USER-AGENT,fxTrade* (USER-AGENT not supported in Clash)
+- DOMAIN,s0.myaqi.cn
 - DOMAIN-KEYWORD,fxTrade
 - DOMAIN-KEYWORD,fxserver
 - DOMAIN-KEYWORD,oanda
 - DOMAIN-SUFFIX,apextraderfunding.com
+- DOMAIN-SUFFIX,bitfrog.io
 - DOMAIN-SUFFIX,bloomberg.com
 - DOMAIN-SUFFIX,capital.com
 - DOMAIN-SUFFIX,chasingreturns.com
