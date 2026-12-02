@@ -5,7 +5,6 @@ payload:
 - DOMAIN,nom.telemetrydeck.com
 - DOMAIN,stat.youpin.mi.com
 - DOMAIN,stats.grafana.org
-- DOMAIN-SUFFIX,amplitude.com
 - DOMAIN-SUFFIX,beacon.qq.com
 - DOMAIN-SUFFIX,data.grammarly.com
 - DOMAIN-SUFFIX,data.microsoft.com
