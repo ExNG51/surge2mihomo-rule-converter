@@ -14,25 +14,31 @@ payload:
 - DOMAIN-SUFFIX,ietheivaicai.com # 牛链云 PCDN - https://www.niulink.io/
 - DOMAIN-SUFFIX,kuiniuca.com
 - DOMAIN-SUFFIX,mcdn.bilivideo.cn
+- DOMAIN-SUFFIX,mcdn.bilivideo.com
 - DOMAIN-SUFFIX,mountaintoys.cn
 - DOMAIN-SUFFIX,nexusedgeio.com
 - DOMAIN-SUFFIX,onethingpcs.com
 - DOMAIN-SUFFIX,p2cdn.com
 - DOMAIN-SUFFIX,p2p.huya.com
 - DOMAIN-SUFFIX,p2p.qq.com
+- DOMAIN-SUFFIX,p2p.tracker.tv.sohu.com
 - DOMAIN-SUFFIX,p2perrorlog.douyucdn.cn
 - DOMAIN-SUFFIX,p2plog.douyucdn.cn
 - DOMAIN-SUFFIX,p2ptun.qq.com
 - DOMAIN-SUFFIX,p2pupdate.gamedl.qq.com
 - DOMAIN-SUFFIX,p2pupgrade.gamedl.qq.com
+- DOMAIN-SUFFIX,p2pvod-ws.douyucdn.cn
 - DOMAIN-SUFFIX,pcdn.yximgs.com
 - DOMAIN-SUFFIX,pkoplink.com
 - DOMAIN-SUFFIX,ppio.cloud
 - DOMAIN-SUFFIX,saxysec.com
+- DOMAIN-SUFFIX,stun.qqlive.qq.com
 - DOMAIN-SUFFIX,szbdyd.com
 - DOMAIN-SUFFIX,tianwenca.com
+- DOMAIN-SUFFIX,tp2p.kg.qq.com
 - DOMAIN-SUFFIX,uhabo.com
 - DOMAIN-SUFFIX,xycdn.com
 - DOMAIN-SUFFIX,yfcdn.net
 - DOMAIN-SUFFIX,yfcloud.com
 - DOMAIN-SUFFIX,yfp2p.net
+- DOMAIN-SUFFIX,yirujs.com # 江苏云工厂 CDN
